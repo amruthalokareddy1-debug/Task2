@@ -1,0 +1,27 @@
+
+#hi{
+    text-align: center; display: block;
+}
+.mat
+{
+    font-size:medium;
+}
+.art
+{
+    background-color: black;
+    color: white;
+}
+.pic
+{
+
+    display: flex;
+    
+}
+#para
+{
+    font-size:small;
+}
+.h5
+{
+    display: flex;
+}
